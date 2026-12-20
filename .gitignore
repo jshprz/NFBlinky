@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio cache and per-user settings
+.vs/
+*.user
+*.suo
+
+# VS Code workspace state
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# macOS
+.DS_Store
+
+# NuGet packages are restorable, but run.sh does not restore them on macOS,
+# so they stay committed. Uncomment once restore is part of the build.
+# packages/
